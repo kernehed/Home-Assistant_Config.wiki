@@ -2,7 +2,6 @@ This wiki will be updated on a regular basis, some thing may not be up to date.
 
 
 **_TODO_**
-* I will update my structure to packages when I got time. 
 * Upload more screenshots.
 
 **I'm running Home Assistant on a Rapberry Pi with Hassio.**

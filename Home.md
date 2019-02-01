@@ -8,7 +8,7 @@ This wiki will be updated on a regular basis, some thing may not be up to date.
 
 <br>
 
-_Thanks to [@frenck](https://github.com/frenck/home-assistant-config) for giving me inspiration on his configuration setup._
+
 <br>
 
 _If you want to get in touch with me:_

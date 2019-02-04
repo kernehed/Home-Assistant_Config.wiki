@@ -2,6 +2,7 @@
 
 * alarm_control_panel
 * alarm_control_panel.bwalarm
+* android_ip_webcam
 * api
 * auth
 * automation
@@ -13,7 +14,8 @@
 * binary_sensor.template
 * binary_sensor.zwave
 * camera
-* camera.generic
+* camera.ffmpeg
+* camera.mjpeg
 * camera.uvc
 * cast
 * climate
@@ -31,7 +33,6 @@
 * config.group
 * config.script
 * config.zwave
-* conversation
 * cover
 * cover.deconz
 * cover.zwave
@@ -41,6 +42,7 @@
 * discovery
 * fan
 * fan.zwave
+* ffmpeg
 * frontend
 * group
 * hassio
@@ -75,8 +77,8 @@
 * scene.homeassistant
 * script
 * sensor
+* sensor.android_ip_webcam
 * sensor.brottsplatskartan
-* sensor.command_line
 * sensor.darksky
 * sensor.deconz
 * sensor.feedparser
@@ -91,14 +93,15 @@
 * sensor.scrape
 * sensor.snmp
 * sensor.speedtest
+* sensor.sql
 * sensor.systemmonitor
 * sensor.template
 * sensor.time_date
-* sensor.yr
 * sensor.zwave
 * smhi
 * sun
 * switch
+* switch.android_ip_webcam
 * switch.deconz
 * switch.template
 * switch.zwave

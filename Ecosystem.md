@@ -6,6 +6,7 @@
 * Ikea Trådfri lights (GU10, E27 and E14)
 * Ikea Trådfri motion sensors
 * Ikea Trådfri remotes
+* Ikea Trådfri Outlets
 * Xiaomi Door/Window sensors
 * Fibaro wall plugs
 * Fibaro Smoke detectors

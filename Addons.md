@@ -4,6 +4,7 @@
 * [Dropbox Sync](https://github.com/danielwelch/hassio-dropbox-sync) (Community addon)
 * [Duck DNS](https://www.home-assistant.io/addons/duckdns/)
 * [Let's Encrypt](https://www.home-assistant.io/addons/lets_encrypt/)
+* [MariaDB](https://www.home-assistant.io/addons/mariadb/)
 * [Mosquitto Broker](https://www.home-assistant.io/addons/mosquitto/)
 * [Pi-hole](https://community.home-assistant.io/t/community-hass-io-add-on-pi-hole/33817?u=frenck) (Community addon)
 * [SSH Server](https://www.home-assistant.io/addons/ssh/)

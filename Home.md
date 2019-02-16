@@ -4,7 +4,9 @@ This wiki will be updated on a regular basis, some thing may not be up to date.
 **_TODO_**
 * Upload more screenshots.
 
-**I'm running Home Assistant on a Rapberry Pi with Hassio.**
+~~**I'm running Home Assistant on a Rapberry Pi with Hassio.**~~
+<br>
+**I'm running Hass.io in Docker on a VmWare ESXI Host.**
 
 <br>
 

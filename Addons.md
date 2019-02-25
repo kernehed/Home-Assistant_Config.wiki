@@ -6,8 +6,8 @@
 * [Let's Encrypt](https://www.home-assistant.io/addons/lets_encrypt/)
 * [MariaDB](https://www.home-assistant.io/addons/mariadb/)
 * [Mosquitto Broker](https://www.home-assistant.io/addons/mosquitto/)
-* [Pi-hole](https://community.home-assistant.io/t/community-hass-io-add-on-pi-hole/33817?u=frenck) (Community addon)
+* [Pi-hole](https://community.home-assistant.io/t/community-hass-io-add-on-pi-hole/33817?u=frenck) (Community addon) _Runs on a  external Raspberry Pi._
 * [SSH Server](https://www.home-assistant.io/addons/ssh/)
 * [Samba share](https://www.home-assistant.io/addons/samba/)
 * [Tautulli](https://github.com/hassio-addons/addon-tautulli/blob/master/README.md) (Community addon)
-* [Deconz](https://github.com/marthoc/hassio-addons) (Community addon)
+* [Deconz](https://github.com/marthoc/hassio-addons) (Community addon) _Runs on a  external Raspberry Pi._

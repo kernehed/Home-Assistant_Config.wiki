@@ -17,6 +17,8 @@
 * 3 Chromecast Audio
 * 4 Chromecast Video
 * Luftdaten sensor
+* Playstation 4
+* Epson Projector
 * Philio Multisensor
 * Ubiquiti APs and switches
 * Mikrotik router

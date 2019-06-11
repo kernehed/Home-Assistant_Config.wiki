@@ -22,6 +22,8 @@
 * Philio Multisensor
 * Ubiquiti APs and switches
 * Mikrotik router
+* 2x ESP8266
+* 4x ESP32
 * Some servers
 
 

@@ -29,8 +29,9 @@
 
 ### Presence Detection
 * Mikrotik
-* Google Home BT (Custom component)
+* HA Companion app (ios & android)
 * Google Maps Location Sharing
+* Blueetooth tracker
 
 
 _Will be updated..._

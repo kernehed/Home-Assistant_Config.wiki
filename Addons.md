@@ -1,6 +1,6 @@
 ## Hassio Addons
 
-* [Configurator](https://www.home-assistant.io/addons/configurator)
+* [Portainer](https://github.com/hassio-addons/addon-portainer)
 * [Dropbox Sync](https://github.com/danielwelch/hassio-dropbox-sync) (Community addon)
 * [Duck DNS](https://www.home-assistant.io/addons/duckdns/)
 * [Let's Encrypt](https://www.home-assistant.io/addons/lets_encrypt/)
